@@ -41,3 +41,5 @@ A strip of Jerky baptized in tainted Ichor, suffusing it with a lifegiving power
 
 ### Parasite Eggs
 Eggs laid by loathsome parasites that wormed their way into The Wound from our world after the phenomenon of blood moons began, quickly mutating into monstrous forms. This item can be used to deal a small amount of damage to yourself, spawning 2-3 Parasites that will hunt down nearby monsters and attack them once before returning to their owner. Upon reaching you, they will disappear, giving you some healing. They are vulnerable to attack, however, so this item may be best used if an enemy is already focused on you. The item itself deals 1 damage (half a heart) and each parasite that returns to you restores 3 health (one and a half hearts,) so if even one reaches you, you'll be gaining more health than you spend.
+
+Using this item in the water will spawn squirming Leeches that can swim swiftly, but are sluggish on land. Otherwise, it will spawn flying Mosquitos. 
