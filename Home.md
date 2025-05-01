@@ -11,6 +11,7 @@ The finished version of this mod will likely be quite large, with several comple
 * [Foods And Consumables](https://github.com/TrashElemental/blood_moon_rising/wiki/Foods-And-Consumables)
 * [Potions And Effects](https://github.com/TrashElemental/blood_moon_rising/wiki/Potions-And-Effects)
 * [Tools And Equipment](https://github.com/TrashElemental/blood_moon_rising/wiki/Tools-And-Equipment)
+* [Mobs](https://github.com/TrashElemental/blood_moon_rising/wiki/Mobs)
 
 
 ***
