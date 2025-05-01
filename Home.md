@@ -1,0 +1,14 @@
+**_This mod is currently incomplete, and in the early phases. Any information here may change in the finished version._**
+
+# Blood Moon Rising
+The night falls, a red moon rises, and creatures from another dimension bridge the gap between our worlds. Test your mettle against creatures from The Wound, and harvest their flesh and bone to gain visceral powers and perform mysterious rituals.
+
+This mod is meant to be a fleshpunk/blood magic themed expansion to Minecraft, adding a challenging new 'blood moon' world event. When this event happens, normal mob spawns will be replaced with flesh monsters from an alternate dimension known as 'The Wound.' These mobs can be slain for new materials that will allow the player to craft powerful and unique new gear that draws on vital energies to gain power. By obtaining rare Hearts from more powerful mobs, the players can perform rituals to instill them with power, and imbibe them to gain a buff that lasts until you remove it or die, at the cost of some of your max health. To counterbalance this, this mod also adds some new ways to get the Absorption and Health Boost effects, as well as ways to heal on the go. Overall, this mod is intended to offer a challenging but fun combat and magic themed experience.
+
+Many of this mod's features and overall themes are based on the [Sanguine](https://modrinth.com/datapack/sanguine) datapack by Insomniacs. I was sad to see that Sanguine would no longer be receiving updates, and unfortunately it never really played nice with other mods to begin with, so I was motivated to try and make my own Blood Moon themed project. This mod is **not** intended to be a 1:1 copy of Sanguine, nor will the finished version have all the same content. 
+
+***
+
+Until this mod's official release at an as-yet undetermined date, demos and betas will be playable in my discord server, linked below:
+
+**https://discord.gg/ehTCanCgXa**
