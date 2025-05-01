@@ -12,7 +12,7 @@ The finished version of this mod will likely be quite large, with several comple
 * [Potions And Effects](https://github.com/TrashElemental/blood_moon_rising/wiki/Potions-And-Effects)
 * [Tools And Equipment](https://github.com/TrashElemental/blood_moon_rising/wiki/Tools-And-Equipment)
 
-Many of this mod's features and overall themes are based on the [Sanguine](https://modrinth.com/datapack/sanguine) datapack by Insomniacs. I was sad to see that Sanguine would no longer be receiving updates, and unfortunately it never really played nice with other mods to begin with, so I was motivated to try and make my own Blood Moon themed project. This mod is **not** intended to be a 1:1 copy of Sanguine, nor will the finished version have all the same content. 
+Many of this mod's features and overall themes are based on the [Sanguine](https://modrinth.com/datapack/sanguine) datapack by Insomniacs. I was sad to see that Sanguine would no longer be receiving updates, and unfortunately it never really played nice with other mods to begin with, so I was motivated to try and make my own Blood Moon themed project. This mod is **not** intended to be a 1:1 copy of Sanguine, nor will the finished version have all the same content. This is my own project, meant to stand on its own legs. Some items that are highly based on Sanguine items are included, but are always expanded with my own additional mechanics or changes.
 
 ***
 
