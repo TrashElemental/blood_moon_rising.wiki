@@ -34,7 +34,7 @@ A bottle of the tainted lifeblood of The Wound, a byproduct of it missing an ess
 A bottle of the purified lifeblood of The Wound, glistening with an almost holy light. Like a bottle of Ichor, it can be used to fill certain weapons from this mod, with a Chrism Bottle filling them to their maximum. Additionally, the bottle can be drank to fully restore your health, or give a level of Absorption if you are already at full health. There may be much more important uses for this precious liquid in the future, however...
 
 ### Bolus
-A small clump of organic matter, chewed into a paste by the food-processing sub-organisms of the Wound and mixed with a nourishing compound. Usable as a universal food and growing item for animals, as well as a potent bonemeal substitute. 
+A small clump of organic matter, chewed into a paste by the food-processing sub-organisms of the Wound and mixed with a nourishing compound. Usable as a universal food and growing item for animals, as well as a potent bonemeal substitute that is even capable of growing Nether Wart.
 
 ### Multiplying Morsel
 A strip of Jerky baptized in tainted Ichor, suffusing it with a lifegiving power, but far from perfect. When eaten, it will drain your hunger, rather than filling it, but spawn 1-2 Morsels, tiny copies of yourself that will defend you and attack your enemies. If you want to recoup the loss in hunger, you can interact with these Morsels to regain a small amount of health and hunger. You monster.
