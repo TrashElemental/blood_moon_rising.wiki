@@ -28,6 +28,6 @@ Many of this mod's features and overall themes are based on the [Sanguine](https
 
 ***
 
-Until this mod's official release at an as-yet undetermined date, demos and betas will be playable in my discord server, linked below:
+Until this mod's official release at an as-yet undetermined date, demos and betas will be made available in my discord server, linked below:
 
 **https://discord.gg/ehTCanCgXa**
