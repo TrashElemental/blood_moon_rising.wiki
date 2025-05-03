@@ -1,4 +1,4 @@
-**_This mod is currently incomplete, and in the early phases. Any information here may change in the finished version._**
+**_This mod is currently incomplete, and in the early phases of development. Any information here may change in the finished version._**
 
 # Blood Moon Rising
 The night falls, a red moon rises, and creatures from another dimension bridge the gap between our worlds. Test your mettle against creatures from The Wound, and harvest their flesh and bone to gain visceral powers and perform mysterious rituals.
