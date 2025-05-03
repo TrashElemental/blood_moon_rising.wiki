@@ -12,6 +12,7 @@ The finished version of this mod will likely be quite large, with several comple
 * [Potions And Effects](https://github.com/TrashElemental/blood_moon_rising/wiki/Potions-And-Effects)
 * [Tools And Equipment](https://github.com/TrashElemental/blood_moon_rising/wiki/Tools-And-Equipment)
 * [Mobs](https://github.com/TrashElemental/blood_moon_rising/wiki/Mobs)
+* [Config And Compatibility](https://github.com/TrashElemental/blood_moon_rising/wiki/Config-And-Compatibility)
 
 
 ***
